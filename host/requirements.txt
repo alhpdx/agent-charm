@@ -1,0 +1,7 @@
+numpy
+scipy
+pillow
+pyserial
+mlx-whisper
+mlx-audio
+misaki[en]
